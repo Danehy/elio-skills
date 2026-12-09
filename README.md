@@ -2,7 +2,7 @@
 
 **English** | [简体中文](#简体中文)
 
-**Distilled from open source, returned to open source.**
+**Battle-tested agent skills, distilled from real daily use — every rule in here was paid for by a real mistake. Distilled from open source, returned to open source.**
 
 A small collection of agent skills, distilled from daily real-world use of a personal AI agent. None of these were written in a vacuum: each one was forged by actual tasks, actual failures, and actual corrections — then generalized so anyone running an agent (Muse, Muse, or similar skill-based runtimes) can use them.
 
@@ -33,7 +33,7 @@ MIT — see [LICENSE](LICENSE). (The license text is the canonical English versi
 
 [English](#elio-skills) | **简体中文**
 
-**取之于民，用之于民。**
+**从实战里提炼的 agent 技能集——这里每条规矩，都是拿一次真翻车换来的。取之于民，用之于民。**
 
 这里收集的技能，都来自一个个人 AI agent 的日常实战：被真实任务磨过、被失败教训敲打过，再脱敏、通用化之后发布。它们不是凭空写出来的说明书——每一条规矩背后都有一件真事。任何在用 agent（Muse、Muse 或类似的技能型运行时）的人都可以直接拿去用。
 
