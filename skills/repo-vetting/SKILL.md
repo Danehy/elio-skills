@@ -47,6 +47,24 @@ increment.
   not titles. Same name + same content = duplicate. Same name + different
   content = vet separately. Different names + near-identical bodies =
   keep the better-written one, treat the other as a duplicate.
+- **State capability alignment plainly.** Split candidates into two
+  kinds: hands-and-senses channels (voice, image generation,
+  transcription, scraping, account access, script execution) — things
+  the model cannot grow on its own, worth keeping when the placement
+  holds; and preaching/process content (frameworks teaching the model
+  how to work, which it may already have internalized) — first ask
+  whether the model natively does this better. If the core capability
+  is natively stronger and there is no independent placement (cheaper,
+  offline, a new channel), the verdict must say so outright: "installing
+  this only adds clutter" — never soften it into a shelve. If it is
+  weaker but has a placement (free bulk labor, offline fallback), say
+  where it is weak and which placement justifies keeping it. Users
+  often don't know the agent outclasses the tool; explaining that is
+  the agent's job. Ideas/methodology get internalized on reading —
+  distill the points, don't stuff the whole checklist into standing
+  memory. Format specs (document types, layouts, numbering — hard
+  facts models misremember) are the opposite: keep the full set for
+  on-demand lookup.
 
 ### 3. Check fit and risk
 
@@ -78,7 +96,8 @@ increment.
 
 Report one-off and ongoing costs (tokens, money, maintenance), and state
 plainly whether this makes the agent **actually smarter or just busier**.
-Never hand the user bare options to choose blind.
+Never hand the user bare options to choose blind; when asking for a
+decision, lead with your recommendation and why.
 
 - **Account for usage, not just content.** Judging only by content
   overlap kills good projects: the same repo can be worthless installed
@@ -86,7 +105,14 @@ Never hand the user bare options to choose blind.
   in front of an expensive workflow. Before ruling, ask: *what is the
   cheapest way to use this, and would that way save money or raise
   quality somewhere in my current flows?* Price the best placement,
-  then decide. (Value is a property of placement, not of the thing.)
+  then decide — don't sentence it by its most expensive usage.
+  (Value is a property of placement, not of the thing.)
+- **Check the bundled assets before ruling.** Besides the tool itself,
+  a repo often ships component libraries, templates, examples, datasets,
+  or a docs site — ask of each class, "could this serve as a reference
+  shelf?" A tool that doesn't fit doesn't make the whole repo worthless.
+  UI component/template libraries in particular get a second pass as
+  design reference by default.
 
 ### 5. Reach a verdict — one of four
 
@@ -97,8 +123,21 @@ Never hand the user bare options to choose blind.
 - **Shelve:** not useful now, maybe later. One ledger line with an
   explicit trigger condition. No install, no distillation, zero daily
   cost.
-- **Release:** let it go, with a stated reason. Don't register it, don't
-  leave tails.
+- **Release:** let it go, with a stated reason. Leave one line in the
+  ledger's appendix so it isn't re-vetted next time; leave no tails.
+
+## Batch vetting: cheap-model pre-screening (optional)
+
+For long documents or many repos in parallel, delegate speed-reading and
+structured first passes to a cheap or free model; the main model only
+does the final review. Set a threshold first (e.g. documents over a few
+thousand words, or several repos at once) — below it, just read directly.
+Red line: the verdict, number verification, and the four-way decision
+are never delegated; pre-screen output is a draft, and the final review
+must go back to the original text. Log one line per delegation (which
+lane, volume, actual usage, result, final-review verdict); on failure or
+empty return, do it yourself immediately and still log it. Audit the
+log periodically — an idle lane gets used or cut.
 
 ## Merging: distill similar skills into home-grown ones
 
@@ -115,6 +154,16 @@ chosen by overlap and usage frequency:
    sprawl — build one home-grown "router" skill for it (routing table +
    key points + trigger conditions per source). The sources retire to
    the reference shelf.
+
+**Merging needs a proactive trigger, not the user's question.** Every
+time a vetting verdict is booked or a new skill registered, sweep the
+existing same-shelf skills and ledger entries; if there's real overlap,
+attach a merge proposal (with recommendation and accounting) to that
+report. Periodically (e.g. monthly) run a merge audit: active skills
+pairwise against trigger scenarios, shelved entries grouped by shelf —
+propose options if there's material, or state plainly that you checked
+and found nothing mergeable. A rule that says how to merge but never
+says when to trigger does not exist in practice.
 
 Three red lines:
 
@@ -135,13 +184,24 @@ Three red lines:
 After merging: register the new skill, strike through the merged ones,
 and re-evaluate the merged skill after real use (did it miss a case?
 does it have a redundant step? is there a concrete improvement?).
+Before revising a skill, read its "rejected revisions" section: changes
+the user turned down, or that failed validation and were withdrawn, are
+recorded there with reasons — never re-propose them reworded.
+
+## Process sedimentation
+
+A fixed, repeatedly used method gets turned into a skill on your own
+judgment, without waiting for the user to ask. Standing rules and
+preferences belong in memory/rules files, not skills — a skill holds
+only "method pulled out when this kind of task arrives". Report the
+new skill in one line.
 
 ## Reporting
 
 - Conclusion first, in plain language: what it is and why this verdict.
-- When the user must decide, present the options in a separate, clean
-  message containing only the options — with the step-4 accounting in
-  the message before it.
+- When the user must decide, give your recommendation and reasoning
+  first, then the options (easy to reply to), with the step-4
+  accounting before the options.
 - After the work: update the ledger (registrations, strike-throughs,
   counts). New standing rules go to your canonical rules file, not into
   chat history.
@@ -153,3 +213,5 @@ content-fingerprint dedup and the security scan checklist were sharpened
 by ideas from public skill-curation projects; the usage-based valuation
 rule ("value is a property of placement") came from the user's own
 correction after a good project was nearly misjudged as useless.
+Capability alignment, bundled assets, and proactive merging came from
+later post-mortems of real misjudgments and idle capacity.
