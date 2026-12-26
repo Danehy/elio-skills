@@ -10,7 +10,7 @@ A small collection of agent skills, distilled from daily real-world use of a per
 |---|---|
 | [repo-vetting](skills/repo-vetting/) | A five-step workflow for evaluating an open-source repo/skill before adopting it: identify what it really is, diff against your current stack, scan for security red flags, do the cost accounting (including "value depends on placement"), then reach one of four verdicts — adopt / distill / shelve / release. Includes capability-alignment and bundled-asset checks, cheap-model pre-screening for batch vetting, and a proactive merge-and-distill method for keeping your skill shelf lean. |
 | [qa-self-check](skills/qa-self-check/) | A pre-delivery QA checklist for your own agent's work — UIs, pages, scripts, scheduled jobs, documents. Focused on *usability* bugs (entry semantics, scroll/gesture isolation, layout hierarchy, state lifecycle, data integrity, light/dark modes), not security vulnerabilities. Includes pre-build hard gates (hard-constraints list, horizontal sweep, spec sections, risk tiers) and verification discipline (evidence gate, recurrence escalation, three-state reporting). Verdicts are PASS / HOLD only. |
-| [brain-tidy](skills/brain-tidy/) | A recurring 24-check maintenance pass for a personal agent: ledger reconciliation, doc dedup, staleness scan, backup coverage, capability gaps, failure retrospectives, memory-size audit, convention landing audit, and scripted workspace checks. Report first, merge/delete only after the user approves. |
+| [brain-tidy](skills/brain-tidy/) | A recurring 18-check maintenance pass for a personal agent: ledger reconciliation, doc dedup, staleness scan, backup coverage, capability gaps, failure retrospectives, memory-size audit, convention landing audit, and scripted workspace checks. Report first, merge/delete only after the user approves. |
 
 Each skill is published in English and Simplified Chinese (`SKILL.md` / `SKILL.zh-CN.md`), with identical content.
 
@@ -40,7 +40,7 @@ MIT — see [LICENSE](LICENSE). (The license text is the canonical English versi
 |---|---|
 | [仓库验货 repo-vetting](skills/repo-vetting/) | 在采用一个开源仓库/技能之前的五步验货流程：看清它是什么、与现有能力对照、安全扫描、算成本账（包括「价值由位置决定」的用法账），最后四选一——采用／提炼／备用／放生。另含能力对位与附带资产检查、批量验货的廉价模型初筛、主动触发的同类技能融合方法。 |
 | [自家质检 qa-self-check](skills/qa-self-check/) | 交付自家成品之前的检查清单，覆盖界面、页面、脚本、定时任务与文档。查的是功能与体验 bug（入口语义、滚动手势隔离、主次布局、状态生命周期、数据口径、昼夜双模式），不是安全漏洞。另含开工硬门（硬约束清单、横扫预检、规格四节、风险分档）与验收纪律（证据门、复发升级、三态汇报）。结论只有 PASS / HOLD。 |
-| [大脑规整 brain-tidy](skills/brain-tidy/) | 每 10 天给个人 agent 做一趟二十四查体检对账：台帐、去重、陈旧、备份、能力缺口、翻车复盘、记忆体积、约定落地、脚本体检。先出方案，用户点头才合并删除。 |
+| [大脑规整 brain-tidy](skills/brain-tidy/) | 每 10 天给个人 agent 做一趟十八查体检对账：台帐、去重、陈旧、备份、能力缺口、翻车复盘、记忆体积、约定落地、脚本体检。先出方案，用户点头才合并删除。 |
 
 每个技能都有英文版与简体中文版（`SKILL.md` / `SKILL.zh-CN.md`），内容一致。
 
